@@ -223,14 +223,14 @@ class SingleInstanceInfer:
 if __name__ == '__main__':
     # --- 请在这里配置您的路径 (Please configure your paths here) ---
     # 模型路径
-    MODEL_PATH = '/pretrained/InternVL2-8B-llapa'
+    MODEL_PATH = './pretrained'
     
     # 示例文件夹路径 (请根据您的实际情况修改)
     SAMPLE_BASE_PATH = './sample' # 假设脚本与 'sample' 文件夹在同一目录下
     
     # 图片文件夹和任务文件路径
-    IMAGE_DIR = os.path.join(SAMPLE_BASE_PATH, 'sample1')
-    TASK_FILE = os.path.join(SAMPLE_BASE_PATH, 'task.txt') # 假设您的任务文件名是 task.txt
+    IMAGE_DIR = os.path.join(SAMPLE_BASE_PATH, 'sample_1')
+    TASK_FILE = os.path.join(SAMPLE_BASE_PATH, 'task_description_0.txt')
 
     # --- 检查路径是否存在 (Check if paths exist) ---
     if not os.path.exists(MODEL_PATH):
